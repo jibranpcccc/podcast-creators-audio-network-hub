@@ -1,5 +1,23 @@
 [
   {
+    "id": "podcast-creators-audio-syndication-hub-discord-16",
+    "title": "Music & Audio Production Global Discord",
+    "platform": "Discord",
+    "category": "Podcast Creators",
+    "memberCount": "38,000+ members",
+    "description": "The premier Discord community for podcast hosts, producers, sound engineers, and show editors.",
+    "joinUrl": "https://discord.gg/musicproduction",
+    "tags": [
+      "podcasting",
+      "hosts",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-09"
+  },
+  {
     "id": "podcast-creators-audio-syndication-hub-reddit-15",
     "title": "r/storytelling Narrative Structure",
     "platform": "Reddit",
@@ -15,7 +33,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-08"
   },
   {
@@ -908,23 +926,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "podcast-creators-audio-syndication-hub-discord-16",
-    "title": "Music & Audio Production Global Discord",
-    "platform": "Discord",
-    "category": "Podcast Creators",
-    "memberCount": "38,000+ members",
-    "description": "The premier Discord community for podcast hosts, producers, sound engineers, and show editors.",
-    "joinUrl": "https://discord.gg/musicproduction",
-    "tags": [
-      "podcasting",
-      "hosts",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "podcast-creators-audio-syndication-hub-discord-17",

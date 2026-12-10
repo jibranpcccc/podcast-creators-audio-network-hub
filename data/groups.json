@@ -1,5 +1,23 @@
 [
   {
+    "id": "podcast-creators-audio-syndication-hub-discord-17",
+    "title": "Ableton & Audio Engineering Discord",
+    "platform": "Discord",
+    "category": "Mixing & Clean Up",
+    "memberCount": "44,000+ members",
+    "description": "Vocal track clean-up using iZotope RX, gain staging advice, and microphone shootouts.",
+    "joinUrl": "https://discord.gg/ableton",
+    "tags": [
+      "audio",
+      "izotope",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "podcast-creators-audio-syndication-hub-discord-16",
     "title": "Music & Audio Production Global Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -926,23 +944,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "podcast-creators-audio-syndication-hub-discord-17",
-    "title": "Ableton & Audio Engineering Discord",
-    "platform": "Discord",
-    "category": "Mixing & Clean Up",
-    "memberCount": "44,000+ members",
-    "description": "Vocal track clean-up using iZotope RX, gain staging advice, and microphone shootouts.",
-    "joinUrl": "https://discord.gg/ableton",
-    "tags": [
-      "audio",
-      "izotope",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "podcast-creators-audio-syndication-hub-discord-18",

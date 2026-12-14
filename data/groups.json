@@ -1,5 +1,23 @@
 [
   {
+    "id": "podcast-creators-audio-syndication-hub-discord-18",
+    "title": "Voice Actors Guild Discord",
+    "platform": "Discord",
+    "category": "Vocal Talent",
+    "memberCount": "41,000+ members",
+    "description": "Casting calls for podcasts, audio drama auditions, and vocal warmup exercises.",
+    "joinUrl": "https://discord.gg/voiceacting",
+    "tags": [
+      "voiceacting",
+      "talent",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14"
+  },
+  {
     "id": "podcast-creators-audio-syndication-hub-discord-17",
     "title": "Ableton & Audio Engineering Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10"
   },
   {
@@ -944,23 +962,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "podcast-creators-audio-syndication-hub-discord-18",
-    "title": "Voice Actors Guild Discord",
-    "platform": "Discord",
-    "category": "Vocal Talent",
-    "memberCount": "41,000+ members",
-    "description": "Casting calls for podcasts, audio drama auditions, and vocal warmup exercises.",
-    "joinUrl": "https://discord.gg/voiceacting",
-    "tags": [
-      "voiceacting",
-      "talent",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "podcast-creators-audio-syndication-hub-discord-19",

@@ -1,5 +1,23 @@
 [
   {
+    "id": "podcast-creators-audio-syndication-hub-discord-20",
+    "title": "Sound Designers Lounge Discord",
+    "platform": "Discord",
+    "category": "Audio Post-Production",
+    "memberCount": "32,000+ members",
+    "description": "Custom sound effects libraries, Foley recording techniques, and theme music composition.",
+    "joinUrl": "https://discord.gg/sounddesign",
+    "tags": [
+      "sound-design",
+      "foley",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "id": "podcast-creators-audio-syndication-hub-discord-19",
     "title": "Content Creators Hub Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
   },
   {
@@ -980,23 +998,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "podcast-creators-audio-syndication-hub-discord-20",
-    "title": "Sound Designers Lounge Discord",
-    "platform": "Discord",
-    "category": "Audio Post-Production",
-    "memberCount": "32,000+ members",
-    "description": "Custom sound effects libraries, Foley recording techniques, and theme music composition.",
-    "joinUrl": "https://discord.gg/sounddesign",
-    "tags": [
-      "sound-design",
-      "foley",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "podcast-creators-audio-syndication-hub-discord-21",

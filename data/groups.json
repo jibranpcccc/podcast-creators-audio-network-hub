@@ -1,5 +1,23 @@
 [
   {
+    "id": "podcast-creators-audio-syndication-hub-telegram-24",
+    "title": "Voice Artists Network Telegram",
+    "platform": "Telegram",
+    "category": "Voiceover Jobs",
+    "memberCount": "27,000+ members",
+    "description": "Commercial and podcast intro voiceover casting notices and vocal health tips.",
+    "joinUrl": "https://t.me/voiceacting",
+    "tags": [
+      "voiceacting",
+      "gigs",
+      "telegram"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-29"
+  },
+  {
     "id": "podcast-creators-audio-syndication-hub-telegram-23",
     "title": "Audio Engineering Insights Telegram",
     "platform": "Telegram",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-28"
   },
   {
@@ -1052,23 +1070,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "podcast-creators-audio-syndication-hub-telegram-24",
-    "title": "Voice Artists Network Telegram",
-    "platform": "Telegram",
-    "category": "Voiceover Jobs",
-    "memberCount": "27,000+ members",
-    "description": "Commercial and podcast intro voiceover casting notices and vocal health tips.",
-    "joinUrl": "https://t.me/voiceacting",
-    "tags": [
-      "voiceacting",
-      "gigs",
-      "telegram"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "podcast-creators-audio-syndication-hub-telegram-25",

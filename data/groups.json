@@ -1,5 +1,23 @@
 [
   {
+    "id": "podcast-creators-audio-syndication-hub-forum-26",
+    "title": "Podcast Movement Community",
+    "platform": "Forum",
+    "category": "Industry Conferences",
+    "memberCount": "85,000+ members",
+    "description": "The world's largest gathering of podcasters sharing monetization, networking, and growth insights.",
+    "joinUrl": "https://podcastmovement.com",
+    "tags": [
+      "podcastmovement",
+      "conference",
+      "forum"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "podcast-creators-audio-syndication-hub-telegram-25",
     "title": "Media Creators Daily Telegram",
     "platform": "Telegram",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1088,23 +1106,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "podcast-creators-audio-syndication-hub-forum-26",
-    "title": "Podcast Movement Community",
-    "platform": "Forum",
-    "category": "Industry Conferences",
-    "memberCount": "85,000+ members",
-    "description": "The world's largest gathering of podcasters sharing monetization, networking, and growth insights.",
-    "joinUrl": "https://podcastmovement.com",
-    "tags": [
-      "podcastmovement",
-      "conference",
-      "forum"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "podcast-creators-audio-syndication-hub-forum-27",
